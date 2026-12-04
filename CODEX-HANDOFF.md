@@ -4,9 +4,9 @@
 
 1. Mở thư mục `kidtrack-main` được giải nén từ gói ZIP mới nhất làm workspace. Đây là **bản nguồn chuẩn đang làm**; không dùng các bản cũ ở thư mục lưu trữ.
 2. Đọc file này và `kidtrack-main\README.txt` trước khi sửa.
-3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.58**; thông tin phiên bản trong hai file này là nguồn chính xác.
+3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.59**; thông tin phiên bản trong hai file này là nguồn chính xác.
 4. Sửa trực tiếp trong `kidtrack-main`. Sau mỗi thay đổi phát hành, đồng bộ `APP_VER` + `APP_BUILD` trong `index.html`, `version` + `build` trong `version.json`, đồng thời tăng cache name `kidtrack-vNN` trong `sw.js`.
-5. Tạo gói ZIP mới để anh tải lên GitHub; không ghi đè các bản ZIP cũ. Dùng tên có số phiên bản mới, ví dụ `KidTrack-v1.10.58-GitHub.zip`.
+5. Tạo gói ZIP mới để anh tải lên GitHub; không ghi đè các bản ZIP cũ. Dùng tên có số phiên bản mới, ví dụ `KidTrack-v1.10.59-GitHub.zip`.
 
 ## Chọn đúng thư mục nguồn
 
@@ -14,6 +14,7 @@ Bản ZIP mới nhất là nguồn chuẩn; các thư mục/bản cũ khác tron
 
 ## Tình trạng bản hiện tại
 
+- **v1.10.59:** tên giáo viên trong lịch chính khóa Home ưu tiên theo từng ô TKB; thêm ghi chú cho từng buổi học thêm và buổi học bù/ngoài lịch.
 - **v1.10.58:** phần tạo/sửa TKB có danh sách chọn môn, tự gợi ý giáo viên theo TKB đã lưu gần nhất và phân biệt nền buổi sáng/chiều.
 - **v1.10.57:** thêm lựa chọn đóng trước cả khóa để theo dõi số buổi/tổng buổi; số tiền đã đóng và lịch sử thanh toán vẫn được lưu.
 - **v1.10.50:** thêm nút chuông cạnh icon cài đặt; danh sách thông báo trong app; lưu thông báo phiên bản mới và thông báo đẩy trong IndexedDB; đánh dấu đã đọc; giữ nhắc cập nhật đến khi đã cài phiên bản đó; đồng bộ số chưa đọc lên app badge bằng Web Badging API khi thiết bị hỗ trợ.
