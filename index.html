@@ -328,6 +328,23 @@ html[data-skin=christmas] nav button{color:#496856}
 html[data-skin=christmas] nav button.on{color:#fff;background:linear-gradient(145deg,#17623f,#0d422f);border-color:#bfaa69;box-shadow:inset 0 1px #ffffff50,0 2px 8px #173a2840}
 html[data-skin=christmas] .tb button.on{background:#17623f;border-color:#cbb56d;color:#fff}
 html[data-skin=christmas] .header-tools #zoomGear,html[data-skin=christmas] .header-tools #noticeBell,html[data-skin=christmas] .header-tools #gear{color:#fff;text-shadow:0 1px 4px #061c14}
+/* Christmas has a photographic seasonal masthead with a separate greeting ribbon. */
+html[data-skin=christmas] #headerPanel{padding:7px;border:2px solid #d3b667;border-radius:20px;background:#123a2d;box-shadow:0 8px 26px #17352340,inset 0 1px #fff8}
+html[data-skin=christmas] #headerPanel::before{background-image:linear-gradient(90deg,rgba(5,29,22,.55),rgba(5,29,22,.20) 55%,rgba(40,13,18,.08)),url("https://images.pexels.com/photos/30004290/pexels-photo-30004290/free-photo-of-festive-winter-night-with-illuminated-cabin-and-tree.jpeg?auto=compress&dpr=1&h=750&w=1260");background-position:center 49%;background-size:cover;filter:saturate(1.06) contrast(1.06);opacity:1;-webkit-mask-image:none;mask-image:none}
+html[data-skin=christmas] .christmas-ribbon{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:1px 4px 5px;padding:5px 10px;border:1px solid #e4ce8d88;border-radius:9px;background:linear-gradient(90deg,#8d2833ed,#a7383be8 47%,#17603eea);color:#fff8e4;letter-spacing:1.5px;font-size:9px;font-weight:800;text-shadow:0 1px 3px #321014}.christmas-ribbon b{font-size:10px;letter-spacing:1.1px}
+html[data-skin=christmas] #hb{min-height:116px;padding:11px 14px;background:linear-gradient(100deg,rgba(8,35,27,.83),rgba(10,35,28,.45) 58%,rgba(48,17,21,.24));border:1px solid #fff5;box-shadow:inset 0 1px #ffffff45;backdrop-filter:blur(1.5px)}
+html[data-skin=christmas] #hb>*{position:relative;z-index:2}
+html[data-skin=christmas] header h1.greeting{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:640px;margin:6px auto 0;padding:9px 14px;border:1px solid #e2c879;border-radius:12px;background:linear-gradient(105deg,#842633 0%,#9b2e39 43%,#17603e 100%);box-shadow:0 4px 12px #102a1f66,inset 0 1px #fff5;color:#fff;font-size:17px;line-height:1.15}
+html[data-skin=christmas] .greeting small{color:#fff1d0;font-size:10px;font-weight:500;letter-spacing:.2px;text-align:right}
+html[data-skin=christmas] main::before{content:"MERRY CHRISTMAS  ·  2026";display:block;margin:9px 0 4px;padding:6px 11px;border-left:4px solid #a12b38;border-right:4px solid #17603e;border-radius:7px;background:linear-gradient(90deg,#fff8e8,#f6eee1 50%,#edf4ec);color:#7e2630;text-align:center;font-size:9px;font-weight:900;letter-spacing:2.2px;box-shadow:0 2px 8px #18372212}
+html[data-skin=christmas] .sc{border:1px solid #dfd4bd;border-left:5px solid var(--c);border-radius:15px;background:linear-gradient(120deg,#fffdf8,#f2f5ed);box-shadow:0 4px 12px #243a2814}
+html[data-skin=christmas] .cd{border:1px solid #d8dfd2;border-radius:15px;background:linear-gradient(145deg,#fffdf8,#f7f6ed);box-shadow:0 4px 14px #1d3a2817}
+html[data-skin=christmas] .cd>h2{color:#17603e}
+html[data-skin=christmas] .fold .fh{border-color:#d8dfd2;background:linear-gradient(90deg,#eaf2e9,#fff7ed);color:#254d38}
+html[data-skin=christmas] button.add,html[data-skin=christmas] button.p{border-color:#17603e;background:linear-gradient(105deg,#8e2733,#17603e);color:#fff;box-shadow:0 3px 8px #173a2825}
+html[data-skin=christmas] nav{border:1px solid #d0bd83;background:linear-gradient(180deg,#fffaf0f7,#eff3e9fa);box-shadow:0 8px 24px #173a2830}
+html[data-skin=christmas] nav button.on{border-color:#d7bd72;background:linear-gradient(145deg,#9b2e39,#17603e);color:#fff}
+html[data-skin=christmas] .stu-context{background:linear-gradient(105deg,#17603e,#8c2935);border-color:#dec782}
 </style></head><body><div id="app"><div class="ld"><img src="icon-192.png" alt=""><b>KidTrack</b></div></div>
 <script type="module">
 /* ==== DÁN CẤU HÌNH FIREBASE CỦA ANH VÀO ĐÂY (Project settings > Your apps > Web) ==== */
@@ -338,7 +355,7 @@ import {initializeAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateCha
 import {getFirestore,collection,doc,addDoc,setDoc,updateDoc,deleteDoc,onSnapshot,query,where,getDocs,serverTimestamp,Timestamp,writeBatch} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import {addTimetablePeriod,isLessonReminderCancelled,notificationRouteFromSearch} from './kidtrack-core.mjs';
 const app=initializeApp(FB),auth=initializeAuth(app,{persistence:[indexedDBLocalPersistence,browserLocalPersistence]}),db=getFirestore(app);
-const APP_VER='1.10.60',APP_BUILD='11/12/2026 14:51';
+const APP_VER='1.10.61',APP_BUILD='11/12/2026 15:27';
 let swRegistration=null,appUpdateAvailable='',appUpdateStatus='',noticeUnread=0,noticeDbPromise=null,noticeItems=[];const NOTICE_DB='kidtrack-notices-v1';
 const verCmp=(a,b)=>{const x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]||0)-(y[i]||0);if(d)return Math.sign(d)}return 0};
 function updateStatus(s){appUpdateStatus=s;const e=$('#appUpdateStatus'),b=$('#updateBannerStatus');if(e)e.textContent=s;if(b)b.textContent=s}
@@ -459,7 +476,7 @@ setInterval(tick,1000);document.addEventListener('visibilitychange',()=>{if(!doc
 navigator.serviceWorker?.addEventListener('message',e=>{if(e.data?.type==='kidtrack-notice-updated'){syncNoticeState();if(document.getElementById('noticeCenter'))renderNoticePanel()}});
 const greet=()=>{const h=new Date().getHours();return h>=4&&h<12?'Chào buổi sáng':h>=12&&h<18?'Chào buổi chiều':'Chào buổi tối'},greetExtra=['Chúc cả nhà vui vẻ','Một ngày thật tốt nhé','Cùng cố gắng nhé','Luôn vui và khỏe nhé','Bình an, nhiều niềm vui'][Math.floor(Math.random()*5)];
 function header(){const dw=new Date().getDay(),L=D.courses.flatMap(c=>{const s=D.students.find(x=>x.id===c.studentId);return s?sched(c).filter(x=>x.d===dw).map(x=>({t:x.t||'',s:s.name,c:c.name})):[]}).sort((a,b)=>(a.t||'99').localeCompare(b.t||'99')||a.s.localeCompare(b.s,'vi'));
- return `<header><div id="headerPanel"><div id="hb"><div class="tl"><b id="tm"></b><div id="dt"></div></div><div class="tr"><div class="header-tools"><button id="zoomGear" data-a="zoomPanel" aria-label="Thu phóng" title="Thu phóng">Aa</button><button id="noticeBell" data-a="noticeCenter" aria-label="Thông báo" title="Thông báo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="noticeBadge" hidden></span></button><button id="gear" data-a="cfg" aria-label="Tùy chỉnh">⚙︎</button></div><div class="weather-info"><div class="wl"><span id="wx"></span><button id="wr" data-a="wref" aria-label="Làm mới thời tiết">↻</button></div><div id="wu"></div></div></div></div><h1 class="greeting"><span>${greet()}!</span><small>${greetExtra}</small></h1></div><div class="sub">${isAdmin()?'':'<div>Chế độ xem</div>'}</div></header>`}
+ return `<header><div id="headerPanel">${skin()==='christmas'?'<div class="christmas-ribbon"><span>NOËL · 2026</span><b>GIÁNG SINH AN LÀNH</b></div>':''}<div id="hb"><div class="tl"><b id="tm"></b><div id="dt"></div></div><div class="tr"><div class="header-tools"><button id="zoomGear" data-a="zoomPanel" aria-label="Thu phóng" title="Thu phóng">Aa</button><button id="noticeBell" data-a="noticeCenter" aria-label="Thông báo" title="Thông báo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="noticeBadge" hidden></span></button><button id="gear" data-a="cfg" aria-label="Tùy chỉnh">⚙︎</button></div><div class="weather-info"><div class="wl"><span id="wx"></span><button id="wr" data-a="wref" aria-label="Làm mới thời tiết">↻</button></div><div id="wu"></div></div></div></div><h1 class="greeting"><span>${greet()}!</span><small>${greetExtra}</small></h1></div><div class="sub">${isAdmin()?'':'<div>Chế độ xem</div>'}</div></header>`}
 /* ẩn thanh tab khi cuộn xuống, chụm hai ngón để đổi cỡ chữ */
 /* thanh tab tự ẩn sau 5 giây; vuốt lên để ẩn, vuốt xuống để hiện (giống My Race) */
 let navOff=false,navT=0,navInit=false,lastStu=null,ts=null;
