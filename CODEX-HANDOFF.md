@@ -4,15 +4,17 @@
 
 1. Mở thư mục `kidtrack-main` được giải nén từ gói ZIP mới nhất làm workspace. Đây là **bản nguồn chuẩn đang làm**; không dùng các bản cũ ở thư mục lưu trữ.
 2. Đọc file này và `kidtrack-main\README.txt` trước khi sửa.
-3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.59**; thông tin phiên bản trong hai file này là nguồn chính xác.
+3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.60**; thông tin phiên bản trong hai file này là nguồn chính xác.
 4. Sửa trực tiếp trong `kidtrack-main`. Sau mỗi thay đổi phát hành, đồng bộ `APP_VER` + `APP_BUILD` trong `index.html`, `version` + `build` trong `version.json`, đồng thời tăng cache name `kidtrack-vNN` trong `sw.js`.
-5. Tạo gói ZIP mới để anh tải lên GitHub; không ghi đè các bản ZIP cũ. Dùng tên có số phiên bản mới, ví dụ `KidTrack-v1.10.59-GitHub.zip`.
+5. Tạo gói ZIP mới để anh tải lên GitHub; không ghi đè các bản ZIP cũ. Dùng tên có số phiên bản mới, ví dụ `KidTrack-v1.10.60-GitHub.zip`.
 
 ## Chọn đúng thư mục nguồn
 
 Bản ZIP mới nhất là nguồn chuẩn; các thư mục/bản cũ khác trong Downloads chỉ là lưu trữ. **Không lấy chúng làm nguồn phát hành.** Không xóa hoặc sửa bản lưu trữ nếu anh chưa yêu cầu.
 
 ## Tình trạng bản hiện tại
+
+- **v1.10.60:** thêm giao diện Giáng sinh với ảnh chụp cabin trang trí đèn của Rob Bertrand trên Pexels; ảnh nguồn được ghi trong Cài đặt và `PHOTO-CREDITS.md`.
 
 - **v1.10.59:** tên giáo viên trong lịch chính khóa Home ưu tiên theo từng ô TKB; thêm ghi chú cho từng buổi học thêm và buổi học bù/ngoài lịch.
 - **v1.10.58:** phần tạo/sửa TKB có danh sách chọn môn, tự gợi ý giáo viên theo TKB đã lưu gần nhất và phân biệt nền buổi sáng/chiều.
