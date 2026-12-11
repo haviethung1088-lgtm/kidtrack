@@ -2,8 +2,8 @@
 
 ## Christmas interface
 
-- **Photo:** “Festive Winter Night with Illuminated Cabin and Tree”
-- **Photographer:** Rob Bertrand
-- **Source:** https://www.pexels.com/photo/festive-winter-night-with-illuminated-cabin-and-tree-30004290/
-- **Use:** Background image in the Christmas theme (`index.html`). The photo is served from Pexels.
+- **Photo:** “Red and Gold Baubles on Snowy Christmas Tree”
+- **Photographer:** Anna Tarazevich
+- **Source:** https://www.pexels.com/photo/red-and-gold-baubles-on-snowy-christmas-tree-6123678/
+- **Use:** Christmas theme weather banner and page background (`index.html`). Served from Pexels.
 - **License:** Pexels marks the photo as free under the Pexels License.
