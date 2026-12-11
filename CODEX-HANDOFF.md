@@ -4,7 +4,7 @@
 
 1. Mở thư mục `kidtrack-main` được giải nén từ gói ZIP mới nhất làm workspace. Đây là **bản nguồn chuẩn đang làm**; không dùng các bản cũ ở thư mục lưu trữ.
 2. Đọc file này và `kidtrack-main\README.txt` trước khi sửa.
-3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.64**; thông tin phiên bản trong hai file này là nguồn chính xác.
+3. Kiểm tra `version.json` và `APP_VER` trong `index.html` trước khi bắt đầu. Tại thời điểm bàn giao này, bản mới nhất là **v1.10.65**; thông tin phiên bản trong hai file này là nguồn chính xác.
 4. Sửa trực tiếp trong `kidtrack-main`. Sau mỗi thay đổi phát hành, đồng bộ `APP_VER` + `APP_BUILD` trong `index.html`, `version` + `build` trong `version.json`, đồng thời tăng cache name `kidtrack-vNN` trong `sw.js`.
 5. Tạo gói ZIP mới để anh tải lên GitHub; không ghi đè các bản ZIP cũ. Dùng tên có số phiên bản mới, ví dụ `KidTrack-v1.10.62-GitHub.zip`.
 
@@ -16,7 +16,7 @@ Bản ZIP mới nhất là nguồn chuẩn; các thư mục/bản cũ khác tron
 
 - **v1.10.60:** thêm giao diện Giáng sinh với ảnh thật từ Pexels.
 - **v1.10.62:** làm sáng ảnh nền Giáng sinh; đồng bộ xanh, đỏ, vàng và trắng; đổi icon theo mùa; thêm dây đèn, bông tuyết treo, nút bật/tắt tuyết rơi và người tuyết góc màn hình.
-- **v1.10.64:** đưa điều khiển tuyết vào Cài đặt, giữ tiêu đề lễ hội trên một dòng, tăng tương phản thẻ học viên Home, đặt người tuyết và cây thông sát góc không có huy hiệu tròn.
+- **v1.10.65:** đưa điều khiển tuyết vào Cài đặt, giữ tiêu đề lễ hội trên một dòng, tăng tương phản thẻ học viên Home, đặt người tuyết và cây thông sát góc không có huy hiệu tròn.
 
 - **v1.10.59:** tên giáo viên trong lịch chính khóa Home ưu tiên theo từng ô TKB; thêm ghi chú cho từng buổi học thêm và buổi học bù/ngoài lịch.
 - **v1.10.58:** phần tạo/sửa TKB có danh sách chọn môn, tự gợi ý giáo viên theo TKB đã lưu gần nhất và phân biệt nền buổi sáng/chiều.
