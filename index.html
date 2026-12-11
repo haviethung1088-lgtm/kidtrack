@@ -400,6 +400,15 @@ html[data-skin=christmas] .xmas-settings{margin:12px 0;padding:12px;border:1px s
 #app.xmas-effects-on main h2::before{content:"❄";display:inline-block;margin-right:.42em;color:#bd9a32;font-size:.82em;vertical-align:.04em;text-shadow:0 0 5px #f4d97880}
 #app.xmas-effects-on main h3::before{content:"✦";display:inline-block;margin-right:.4em;color:#b52c3b;font-size:.78em;vertical-align:.08em;text-shadow:0 0 4px #dca94b70}
 #app.xmas-effects-on main .fh::before{content:"❅";display:inline-block;margin-right:.45em;color:#187244;font-size:.9em;text-shadow:0 0 4px #b5d7bb}
+
+/* v1.10.69: half-size corner decoration, snowman foreground, tree half off-screen; nav stays above it */
+#xmasSnowman{right:-40px;bottom:0;width:150px;height:100px;overflow:hidden;z-index:32}
+#xmasSnowman .xmas-corner-tree{right:0;bottom:-8px;width:110px;height:105px}
+#xmasSnowman .xmas-tree-emoji{right:0;bottom:0;font-size:86px}
+#xmasSnowman .xmas-tree-lights{right:12px;bottom:12px;width:60px;height:70px;background-size:100% 100%;filter:drop-shadow(0 0 3px #ffe778)}
+#xmasSnowman .xmas-snowman-person{left:20px;bottom:-6px;font-size:56px;z-index:4}
+nav{z-index:2147483000!important}
+@media(min-width:900px){#xmasSnowman{right:-58px;bottom:0;width:178px;height:118px}#xmasSnowman .xmas-corner-tree{right:0;bottom:-10px;width:130px;height:122px}#xmasSnowman .xmas-tree-emoji{font-size:102px}#xmasSnowman .xmas-tree-lights{right:14px;bottom:14px;width:72px;height:82px}#xmasSnowman .xmas-snowman-person{left:24px;bottom:-7px;font-size:66px}}
 </style></head><body><div id="app"><div class="ld"><img src="icon-192.png" alt=""><b>KidTrack</b></div></div>
 <script type="module">
 /* ==== DÁN CẤU HÌNH FIREBASE CỦA ANH VÀO ĐÂY (Project settings > Your apps > Web) ==== */
@@ -410,7 +419,7 @@ import {initializeAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateCha
 import {getFirestore,collection,doc,addDoc,setDoc,updateDoc,deleteDoc,onSnapshot,query,where,getDocs,serverTimestamp,Timestamp,writeBatch} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import {addTimetablePeriod,isLessonReminderCancelled,notificationRouteFromSearch} from './kidtrack-core.mjs';
 const app=initializeApp(FB),auth=initializeAuth(app,{persistence:[indexedDBLocalPersistence,browserLocalPersistence]}),db=getFirestore(app);
-const APP_VER='1.10.68',APP_BUILD='11/12/2026 16:48';
+const APP_VER='1.10.69',APP_BUILD='11/12/2026 16:56';
 let swRegistration=null,appUpdateAvailable='',appUpdateStatus='',noticeUnread=0,noticeDbPromise=null,noticeItems=[];const NOTICE_DB='kidtrack-notices-v1';
 const verCmp=(a,b)=>{const x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]||0)-(y[i]||0);if(d)return Math.sign(d)}return 0};
 function updateStatus(s){appUpdateStatus=s;const e=$('#appUpdateStatus'),b=$('#updateBannerStatus');if(e)e.textContent=s;if(b)b.textContent=s}
